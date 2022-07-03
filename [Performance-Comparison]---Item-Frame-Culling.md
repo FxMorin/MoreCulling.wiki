@@ -4,6 +4,8 @@ Here we will be showing off the item frame culling, and comparing it against van
 3-face culling is a system I use to only render 3-sides of an item in item frames. This is only active when items in an item frame are not rotated on a 45-degree angle.  
 **W.I.P.** - Explain how it works
 
+These test comparisons are using 7350 invisible item frames with a stone block in them.
+
 **Vanilla:** ~35 fps  
 <img alt="Vanilla" src="https://github.com/fxmorin/MoreCulling/blob/master/images/ItemFrameCulling/vanilla-0.4.0.png?raw=true" width="50%">  
 
