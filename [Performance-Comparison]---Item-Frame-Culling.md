@@ -16,7 +16,7 @@ Here we will be showing off the item frame culling, and comparing it against van
 **Sodium + MoreCulling:** ~55 fps  
 <img alt="Sodium and MoreCulling" src="https://github.com/fxmorin/MoreCulling/blob/master/images/ItemFrameCulling/sodium+moreculling-0.4.0.png?raw=true" width="50%">  
 
-As you can see, MoreCulling drastically improves vanilla and greatly help with Sodium
+As you can see, MoreCulling drastically improves vanilla and sodium
 
 ## General Item Frame Culling
 Here I will talk about culling the back of item frames. **W.I.P.**
