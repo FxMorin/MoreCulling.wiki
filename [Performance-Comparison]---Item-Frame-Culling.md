@@ -1,0 +1,22 @@
+Here we will be showing off the item frame culling, and comparing it against vanilla & sodium.  
+
+## 3 Face Culling
+3-face culling is a system I use to only render 3-sides of an item in item frames. This is only active when items in an item frame are not rotated on a 45-degree angle.  
+**W.I.P.** - Explain how it works
+
+**Vanilla:** ~35 fps  
+<img alt="Vanilla" src="https://github.com/fxmorin/MoreCulling/blob/master/images/ItemFrameCulling/vanilla-0.4.0.png?raw=true" width="50%">  
+
+**Sodium:** ~45 fps  
+<img alt="Sodium" src="https://github.com/fxmorin/MoreCulling/blob/master/images/ItemFrameCulling/sodium-0.4.0.png?raw=true" width="50%">  
+
+**MoreCulling:** ~45 fps  
+<img alt="MoreCulling" src="https://github.com/fxmorin/MoreCulling/blob/master/images/ItemFrameCulling/moreculling-0.4.0.png?raw=true" width="50%">  
+
+**Sodium + MoreCulling:** ~55 fps  
+<img alt="Sodium and MoreCulling" src="https://github.com/fxmorin/MoreCulling/blob/master/images/ItemFrameCulling/sodium+moreculling-0.4.0.png?raw=true" width="50%">  
+
+As you can see, MoreCulling drastically improves vanilla and greatly help with Sodium
+
+## General Item Frame Culling
+Here I will talk about culling the back of item frames. **W.I.P.**
