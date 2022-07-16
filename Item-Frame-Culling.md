@@ -19,7 +19,7 @@ As you can see, MoreCulling drastically improves vanilla and sodium when it come
 ## How it works
 3-Face culling is exactly as it sounds, it only renders 3-faces. This means that instead of rendering 6 faces for each block, you only render 3 based on where the player's camera is located, the frame's rotation, and the rotation of the item.  
 Using those we are able to determine what faces the player is able to see, allowing us to remove the other faces from being rendered.  
-There's a bunch of other stuff happening behind the scenes, although I don't want to bore you. So if you are interesting just go look at the code ;)
+There's a bunch of other stuff happening behind the scenes, although I don't want to bore you. So if you are interested just go look at the code ;)  
 The reason that this only works when the item in the item frame is not on a 45-degree is pretty simple. That would be 4-faces and it's on the todo-list ;)
 
 # Back Culling
