@@ -26,7 +26,7 @@ The reason that this only works when the item in the item frame is not on a 45-d
 Back culling does as it says, it removes the back of items in item frames if it's impossible for you to see the back of the item frame.  
 This has a large impact since items in item frames consist of many boxes, each with 6 sides. Some items have 32+ of these boxes. So culling them saves you 32 render calls per item frame, this is much more visible when the items are enchanted since these calls are more expensive!
   
-## Comparing Performance (W.I.P.)
+## Comparing Performance
 **TODO**
 
 ## How it works
