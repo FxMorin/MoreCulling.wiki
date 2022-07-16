@@ -1,6 +1,6 @@
 On this page, we will compare vanilla, sodium, and MoreCulling. To show how much MoreCulling can help with performance
 
-## 3 Face Culling
+## 3-Face Culling
 3-face culling is a system I use to only render 3-sides of an item in item frames. This is only active when items in an item frame are not rotated on a 45-degree angle.  
 **W.I.P.** - Explain how it works
 
