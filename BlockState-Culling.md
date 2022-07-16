@@ -1,6 +1,7 @@
 # Aggressive BlockState Culling
 Blockstate culling is how the game culls faces of blocks that you can't see. Although the game only supports culling non-full block faces against full blocks. Leading to many of the block faces not being culled, slowing down your render time.  
-There are many places in the game that naturally have many of these non-full block culling issues, a couple of examples would be: Bamboo forest (bamboo), end islands (chorus plants), and many decoration structures (villages, mansions).
+There are many places in the game that naturally have many of these non-full block culling issues, a couple of examples would be: Bamboo forest (bamboo), end islands (chorus plants), and many decoration structures (villages, mansions).  
+Most of the creations by players end up running into these situations, so the mod really helps out everywhere.
 
 MoreCulling is able to cull these faces without a performance loss allowing you to get better frame rates.
 
