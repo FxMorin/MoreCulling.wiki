@@ -5,16 +5,20 @@ Here you will be able to find more information about MoreCulling, such as: Perfo
 ## Comparing Performance
 - [Aggressive BlockState Culling](https://github.com/fxmorin/MoreCulling/wiki/BlockState-Culling#comparing-performance)
 - [Item Frame 3-Face Culling](https://github.com/fxmorin/MoreCulling/wiki/Item-Frame-Culling#comparing-performance)
-- Item Frame Back Culling - **Coming Soon**
+- Item Frame Back Culling - **Missing Page**
+- Leaves Culling - **Missing Page**
 
 ## Culling Techniques
 - [Aggressive BlockState Culling](https://github.com/fxmorin/MoreCulling/wiki/BlockState-Culling)
 - [Item Frame Culling](https://github.com/fxmorin/MoreCulling/wiki/Item-Frame-Culling)
   - [3-Face Culling](https://github.com/fxmorin/MoreCulling/wiki/Item-Frame-Culling#3-face-culling)
   - [Back Culling](https://github.com/fxmorin/MoreCulling/wiki/Item-Frame-Culling#back-culling)
+- Leaves Culling - **Missing Page**
+- Powder Snow Culling - **Missing Page**
 
 ## Bug Fixes
 - [BlockState Culling Bug Fixes](https://github.com/fxmorin/MoreCulling/wiki/BlockState-Culling#current-bugs-fixed-by-morecullings-aggressive-culling)
+- [Powder Snow Culling](https://bugs.mojang.com/browse/MC-220488)
 
 ## API
 - [Using the API](https://github.com/fxmorin/MoreCulling/wiki/Using-the-API)  
