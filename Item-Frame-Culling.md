@@ -33,3 +33,8 @@ This has a large impact since items in item frames consist of many boxes, each w
 This is very simple to explain. When an item is in a __visible__ item frame. The back of the item renders behind the item frames back, there's no reason to do this since you can't see it.
 But wait, it also works when the item is invisible and for blocks!  
 When the item frame is invisible we check if the block behind the item frame has a solid face, if it does it allows us to remove the back of the item, whether it's a block item or not.
+
+# LOD Culling
+After a certain distance the game will only render the front face of an item, drastically reducing the amount of vertexes. Usually you will not notice it, although if you do and don't like it you can easily turn it off
+
+More Info is required
