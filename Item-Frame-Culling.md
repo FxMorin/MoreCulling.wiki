@@ -4,7 +4,7 @@ On this page, we will compare vanilla, sodium, and MoreCulling. To show how much
 3-face culling is a system I use to only render 3-sides of an item in item frames. This is only active when items in an item frame are not rotated on a 45-degree angle.  
 
 ## Comparing Performance
-These test comparisons are using 7350 invisible item frames with a stone block in them.
+These test comparisons are using 7350 invisible item frames with a stone block in them.  
 **Vanilla:** ~35 fps  
 <a href="https://github.com/fxmorin/MoreCulling/blob/master/images/ItemFrameCulling/vanilla-0.4.0.png"><img alt="Vanilla" src="https://github.com/fxmorin/MoreCulling/blob/master/images/ItemFrameCulling/vanilla-0.4.0.png?raw=true" width="50%"></a>   
 **Sodium:** ~45 fps  
