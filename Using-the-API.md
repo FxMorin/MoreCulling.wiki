@@ -4,7 +4,7 @@
 Including the API in your project using Jitpack  
 1. Head over to: https://jitpack.io/#fxmorin/MoreCulling  
 2. Pick the version you want and select `Get it`  
-3. Include the API using the link provided by JitPack. Should something look like this: `implementation 'com.github.fxmorin:MoreCulling:v0.11.0'`
+3. Include the API using the link provided by JitPack. Should something look like this: `modApi 'com.github.fxmorin:MoreCulling:v0.11.0'`
 4. Reload Gradle and that's it, the API can now be used in your mod.
 Now you can follow the [API Docs](https://github.com/fxmorin/MoreCulling/wiki/Using-the-API#using-custom-block-culling) to use the API correctly  
   
