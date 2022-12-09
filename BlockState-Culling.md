@@ -23,7 +23,7 @@ We do this exactly how Mojang does normal face culling against solid blocks exce
 ## Why does Mojang not also do this?
 There is one good reason why Mojang has not done this themselves. Some faces use transparency in their textures.  
 That may not sound that bad although it is, without this check trapdoors can be used to xray through the world. The game does not have any way of knowing that the trapdoors face isn't solid so it culls its back.  
-MoreCulling runs a transparency check on all block faces when the game starts (unnoticeable) that gets cached as a boolean in BakedModels. This gives the game a way to very quickly check if the block can use MoreCulling's aggressive culling to remove extra faces.
+MoreCulling runs a transparency check on all block faces when the game starts (unnoticeable) and when you change a resource pack. That info gets cached as a boolean in BakedModels and some other locations. This gives the game a way to very quickly/efficiently check if the block can use MoreCulling's aggressive culling to remove extra faces without any visual issues.
 
 ## Current bugs fixed by MoreCulling's aggressive culling  
 - [MC-249693](https://bugs.mojang.com/browse/MC-249693) - Chorus plant culling  
@@ -32,3 +32,6 @@ MoreCulling runs a transparency check on all block faces when the game starts (u
 - [MC-139620](https://bugs.mojang.com/browse/MC-139620) - Fence culling (some exceptions)  
 - [MC-217653](https://bugs.mojang.com/browse/MC-217653) - End Rod culling (some exceptions)  
 **Plus a lot more that haven't been reported or tested**  
+
+## Mod incompatibilities
+This mod makes the assumption that all blocks have the proper culling hitbox setup like vanilla. Some mods like Adorn for example do not do this, which may cause models to cull blocks there touching. There are two ways around this, you could either disable culling modded blocks by default in the settings, or you can use the MoreCulling API to directly disable the culling checks in your mod
