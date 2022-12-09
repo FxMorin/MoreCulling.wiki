@@ -34,4 +34,8 @@ MoreCulling runs a transparency check on all block faces when the game starts (u
 **Plus a lot more that haven't been reported or tested**  
 
 ## Mod incompatibilities
-This mod makes the assumption that all blocks have the proper culling hitbox setup like vanilla. Some mods like Adorn for example do not do this, which may cause models to cull blocks there touching. There are two ways around this, you could either disable culling modded blocks by default in the settings, or you can use the MoreCulling API to directly disable the culling checks in your mod
+This mod makes the assumption that all blocks have the proper culling hitbox setup like vanilla. Some mods like Adorn for example don't do this, which may cause models to cull blocks there touching. There are a few ways to fix this, if you are just a player:  
+1) You can go to the more culling settings in mod menu and disable the specific mod which is having issues
+2) If you have mod menu or sodium, you can disable all modded blocks from culling by default (not recommended)  
+
+If you are a mod developer and your mod is having issues, you can include the MoreCulling API and directly disable culling on your blocks
