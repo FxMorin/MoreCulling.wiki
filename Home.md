@@ -6,7 +6,9 @@ Here you will be able to find more information about MoreCulling, such as: Perfo
 - [Aggressive BlockState Culling](https://github.com/fxmorin/MoreCulling/wiki/BlockState-Culling#comparing-performance)
 - [Item Frame 3-Face Culling](https://github.com/fxmorin/MoreCulling/wiki/Item-Frame-Culling#comparing-performance)
 - Item Frame Back Culling - **Missing Page**
+- [Item Frame Map Culling](https://github.com/fxmorin/MoreCulling/wiki/Item-Frame-Culling#comparing-performance-2)
 - Leaves Culling - **Missing Page**
+- Cloud Culling - **Missing Page**
 
 ## Culling Techniques
 - [Aggressive BlockState Culling](https://github.com/fxmorin/MoreCulling/wiki/BlockState-Culling)
