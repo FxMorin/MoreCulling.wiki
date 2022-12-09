@@ -38,3 +38,20 @@ When the item frame is invisible we check if the block behind the item frame has
 After a certain distance the game will only render the front face of an item, drastically reducing the amount of vertexes. Usually you will not notice it, although if you do and don't like it you can easily turn it off
 
 More Info is required
+
+# Map Culling
+Everyone knows just how bad maps in item frames are, the performance loss is terrible. Well not completely anymore? This optimization does not fix all performance issues with maps and does not cull them in all instances. It does however cull most of them, and just makes the game much smoother when you have maps all over the place!
+
+## Comparing Performance
+I run a pretty beefy setup now, so usually I need insane amounts of entities just to give visible results... Not for maps, 100 maps lowers my fps by ~800.
+**Map Layout:** ~210 fps  
+<a href="https://github.com/fxmorin/MoreCulling/blob/master/images/MapCulling/mapLayout.png"><img alt="Map Layout" src="https://github.com/fxmorin/MoreCulling/blob/master/images/MapCulling/mapLayout.png?raw=true" width="50%"></a>   
+**Behind Maps without MoreCulling:** ~210 fps  
+<a href="https://github.com/fxmorin/MoreCulling/blob/master/images/MapCulling/before.png"><img alt="Without MoreCulling" src="https://github.com/fxmorin/MoreCulling/blob/master/images/MapCulling/before.png?raw=true" width="50%"></a>  
+**Behind Maps with MoreCulling:** ~1040 fps  
+<a href="https://github.com/fxmorin/MoreCulling/blob/master/images/MapCulling/after.png"><img alt="With MoreCulling" src="https://github.com/fxmorin/MoreCulling/blob/master/images/MapCulling/after.png?raw=true" width="50%"></a>  
+
+MoreCulling won't render the maps that are obviously not visible, saving you a ton of performance.
+
+## How it works
+It couldn't be simpler honestly. If your position is anywhere behind the item frame, you can't see it so don't render it ;)
