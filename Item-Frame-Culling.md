@@ -43,7 +43,7 @@ More Info is required
 Everyone knows just how bad maps in item frames are, the performance loss is terrible. Well not completely anymore? This optimization does not fix all performance issues with maps and does not cull them in all instances. It does however cull most of them, and just makes the game much smoother when you have maps all over the place!
 
 ## Comparing Performance
-I run a pretty beefy setup now, so usually I need insane amounts of entities just to give visible results... Not for maps, 100 maps lowers my fps by ~800.
+I run a pretty beefy setup now, so usually I need insane amounts of entities just to give visible results... Not for maps, 100 maps lowers my fps by ~800. xD - GG Mojang  
 **Map Layout:** ~210 fps  
 <a href="https://github.com/fxmorin/MoreCulling/blob/master/images/MapCulling/mapLayout.png"><img alt="Map Layout" src="https://github.com/fxmorin/MoreCulling/blob/master/images/MapCulling/mapLayout.png?raw=true" width="50%"></a>   
 **Behind Maps without MoreCulling:** ~210 fps  
