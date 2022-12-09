@@ -13,8 +13,10 @@ Here you will be able to find more information about MoreCulling, such as: Perfo
 - [Item Frame Culling](https://github.com/fxmorin/MoreCulling/wiki/Item-Frame-Culling)
   - [3-Face Culling](https://github.com/fxmorin/MoreCulling/wiki/Item-Frame-Culling#3-face-culling)
   - [Back Culling](https://github.com/fxmorin/MoreCulling/wiki/Item-Frame-Culling#back-culling)
+  - [Map Culling](https://github.com/fxmorin/MoreCulling/wiki/Item-Frame-Culling#map-culling)
 - Leaves Culling - **Missing Page**
 - Powder Snow Culling - **Missing Page**
+- Cloud Culling - **Missing Page**
 
 ## Bug Fixes
 - [BlockState Culling Bug Fixes](https://github.com/fxmorin/MoreCulling/wiki/BlockState-Culling#current-bugs-fixed-by-morecullings-aggressive-culling)
@@ -22,4 +24,4 @@ Here you will be able to find more information about MoreCulling, such as: Perfo
 
 ## API
 - [Using the API](https://github.com/fxmorin/MoreCulling/wiki/Using-the-API)  
-- API Docs - **Coming Soon**  
+- API Docs - **Missing Page**  
