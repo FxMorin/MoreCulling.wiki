@@ -9,6 +9,7 @@ Here you will be able to find more information about MoreCulling, such as: Perfo
 - [Item Frame Map Culling](https://github.com/fxmorin/MoreCulling/wiki/Item-Frame-Culling#comparing-performance-2)
 - Leaves Culling - **Missing Page**
 - Cloud Culling - **Missing Page**
+- Sign Text Culling - **Missing Page**
 
 ## Culling Techniques
 - [Aggressive BlockState Culling](https://github.com/fxmorin/MoreCulling/wiki/BlockState-Culling)
@@ -19,6 +20,7 @@ Here you will be able to find more information about MoreCulling, such as: Perfo
 - Leaves Culling - **Missing Page**
 - Powder Snow Culling - **Missing Page**
 - Cloud Culling - **Missing Page**
+- Sign Text Culling - **Missing Page**
 
 ## Bug Fixes
 - [BlockState Culling Bug Fixes](https://github.com/fxmorin/MoreCulling/wiki/BlockState-Culling#current-bugs-fixed-by-morecullings-aggressive-culling)
@@ -26,4 +28,6 @@ Here you will be able to find more information about MoreCulling, such as: Perfo
 
 ## API
 - [Using the API](https://github.com/fxmorin/MoreCulling/wiki/Using-the-API)  
-- API Docs - **Missing Page**  
+- [Using Custom Block Culling](https://github.com/fxmorin/MoreCulling/wiki/Using-the-API#Using-Custom-block-culling)
+- [Fixing culling issues on modded blocks](https://github.com/fxmorin/MoreCulling/wiki/Using-the-API#Fixing-culling-issues-on-modded-blocks)
+- API Docs (JavaDoc) - **Missing Page**  
