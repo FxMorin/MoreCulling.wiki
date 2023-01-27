@@ -49,10 +49,6 @@ All you need to do is add a `"cullshapes": []` section to your models with the m
   ],
   "cullshapes": [
     {
-      "from": [ 2, 13, 7 ],
-      "to": [ 14, 15, 9 ]
-    },
-    {
       "from": [ 14, 0, 6 ],
       "to": [ 16, 16, 10 ]
     },
