@@ -22,6 +22,10 @@ Here you will be able to find more information about MoreCulling, such as: Perfo
 - Cloud Culling - **Missing Page**
 - Sign Text Culling - **Missing Page**
 
+## Resource Packs
+- [Custom Culling Shapes](https://github.com/fxmorin/MoreCulling/wiki/Resource-Packs#custom-culling-shapes)
+- [Using Model Shapes](https://github.com/fxmorin/MoreCulling/wiki/Resource-Packs#using-model-shapes)
+
 ## Bug Fixes
 - [BlockState Culling Bug Fixes](https://github.com/fxmorin/MoreCulling/wiki/BlockState-Culling#current-bugs-fixed-by-morecullings-aggressive-culling)
 - [Powder Snow Culling](https://bugs.mojang.com/browse/MC-220488)
