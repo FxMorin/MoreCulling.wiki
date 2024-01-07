@@ -27,11 +27,12 @@ MoreCulling runs a transparency check on all block faces when the game starts (u
 
 ## Current bugs fixed by MoreCulling's aggressive culling  
 - [MC-249693](https://bugs.mojang.com/browse/MC-249693) - Chorus plant culling  
-- [MC-238739](https://bugs.mojang.com/browse/MC-238739) - Bamboo culling (without leaves)  
-- [MC-209633](https://bugs.mojang.com/browse/MC-209633) - Glass pane culling  
+- [MC-238739](https://bugs.mojang.com/browse/MC-238739) - Bamboo culling (without leaves)   
 - [MC-139620](https://bugs.mojang.com/browse/MC-139620) - Fence culling (some exceptions)  
 - [MC-217653](https://bugs.mojang.com/browse/MC-217653) - End Rod culling (some exceptions)  
-**Plus a lot more that haven't been reported or tested**  
+- [MC-209633](https://bugs.mojang.com/browse/MC-209633) - Glass pane culling **MoreCullingExtra only!**  
+  
+_Plus a lot more that haven't been reported or tested_  
 
 ## Mod incompatibilities
 This mod makes the assumption that all blocks have the proper culling hitbox setup like vanilla. Some mods like Adorn for example don't do this, which may cause models to cull blocks there touching. There are a few ways to fix this, if you are just a player:  
