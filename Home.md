@@ -11,6 +11,8 @@ Here you will be able to find more information about MoreCulling, such as: Perfo
 - Cloud Culling - **Missing Page**
 - Sign Text Culling - **Missing Page**
 - Rain/Snow Culling - **Missing Page**
+- End Gateway Culling - **Missing Page**
+- Beacon Beam Culling - **Missing Page**
 
 ## Culling Techniques
 - [Aggressive BlockState Culling](https://github.com/fxmorin/MoreCulling/wiki/BlockState-Culling)
@@ -23,6 +25,8 @@ Here you will be able to find more information about MoreCulling, such as: Perfo
 - Cloud Culling - **Missing Page**
 - Sign Text Culling - **Missing Page**
 - Rain/Snow Culling - **Missing Page**
+- End Gateway Culling - **Missing Page**
+- Beacon Beam Culling - **Missing Page**
 
 ## Resource Packs
 - [Custom Culling Shapes](https://github.com/fxmorin/MoreCulling/wiki/Resource-Packs#custom-culling-shapes)
