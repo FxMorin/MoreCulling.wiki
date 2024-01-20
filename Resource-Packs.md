@@ -135,7 +135,7 @@ The entire cullshape block can be replaced by:
 ```json
 "useModelShape": true
 ```
-So it your json would look like:
+So if your json would look like:
 ```json
 {
     "parent": "block/block",
