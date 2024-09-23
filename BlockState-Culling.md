@@ -8,9 +8,9 @@ MoreCulling is able to cull these faces without a performance loss allowing you 
 ## Comparing Performance  
 **Results may vary drastically!**  
 Without MoreCulling, I get around ~136 frames  
-<a href="https://github.com/fxmorin/MoreCulling/blob/master/images/normally.png"><img alt="Vanilla" src="https://github.com/fxmorin/MoreCulling/blob/master/images/normally.png?raw=true" width="60%"></a>    
+<a href="https://github.com/fxmorin/MoreCulling/blob/master/images/BlockStateCulling/normally.png"><img alt="Vanilla" src="https://github.com/fxmorin/MoreCulling/blob/master/images/BlockStateCulling/normally.png?raw=true" width="60%"></a>    
 With MoreCulling, I get around ~210 frames  
-<a href="https://github.com/fxmorin/MoreCulling/blob/master/images/moreculling.png"><img alt="MoreCulling" src="https://github.com/fxmorin/MoreCulling/blob/master/images/moreculling.png?raw=true" width="60%"></a>  
+<a href="https://github.com/fxmorin/MoreCulling/blob/master/images/BlockStateCulling/moreculling.png"><img alt="MoreCulling" src="https://github.com/fxmorin/MoreCulling/blob/master/images/BlockStateCulling/moreculling.png?raw=true" width="60%"></a>  
 Don't mind that bar, it was a screenshot.  
 Do not expect these results all the time. Bamboo renders 2 extra faces for each block without MoreCulling, which is why the results are so drastic here!
 
