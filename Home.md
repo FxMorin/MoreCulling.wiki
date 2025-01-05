@@ -13,6 +13,7 @@ Here you will be able to find more information about MoreCulling, such as: Perfo
 - Rain/Snow Culling - **Missing Page**
 - End Gateway Culling - **Missing Page**
 - Beacon Beam Culling - **Missing Page**
+- Painting Culling - **Missing Page**
 
 ## Culling Techniques
 - [Aggressive BlockState Culling](https://github.com/fxmorin/MoreCulling/wiki/BlockState-Culling)
@@ -27,6 +28,7 @@ Here you will be able to find more information about MoreCulling, such as: Perfo
 - Rain/Snow Culling - **Missing Page**
 - End Gateway Culling - **Missing Page**
 - Beacon Beam Culling - **Missing Page**
+- Painting Culling - **Missing Page**
 
 ## Resource Packs
 - [Custom Culling Shapes](https://github.com/fxmorin/MoreCulling/wiki/Resource-Packs#custom-culling-shapes)
@@ -34,7 +36,6 @@ Here you will be able to find more information about MoreCulling, such as: Perfo
 
 ## Bug Fixes
 - [BlockState Culling Bug Fixes](https://github.com/fxmorin/MoreCulling/wiki/BlockState-Culling#current-bugs-fixed-by-morecullings-aggressive-culling)
-- [Powder Snow Culling](https://bugs.mojang.com/browse/MC-220488)
 
 ## API
 - [Using the API](https://github.com/fxmorin/MoreCulling/wiki/Using-the-API)  
