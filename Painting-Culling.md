@@ -19,3 +19,8 @@ These test comparisons are using 330 paintings of various sizes.
 <a href="https://github.com/user-attachments/assets/7e90af00-d086-4368-9952-58093b21ee93"><img alt="Sodium and MoreCulling" src="https://github.com/user-attachments/assets/7e90af00-d086-4368-9952-58093b21ee93" width="50%"></a>  
 
 As you can see, MoreCulling has a large improvement when rendering paintings. With both Vanilla and Sodium.
+
+## How it works
+For some reason, mojang renders every single painting as if each block was its own painting. So between every block, the painting renders its border within itself. You can't see it, but its affecting your performance.
+We simply stop rendering these if its not the outside of the frame.
+We also do some culling checks and remove the back of the painting if you can't see it.
