@@ -21,7 +21,7 @@ Here you will be able to find more information about MoreCulling, such as: Perfo
   - [[3-Face Culling|Item-Frame-Culling#3-face-culling]]
   - [[Back Culling|Item-Frame-Culling#back-culling]]
   - [[Map Culling|Item-Frame-Culling#map-culling]]
-- Leaves Culling - **Missing Page**
+- [[Leaves Culling|Leaves-Culling#default]]
 - Powder Snow Culling - **Missing Page**
 - Cloud Culling - **Missing Page**
 - Sign Text Culling - **Missing Page**
