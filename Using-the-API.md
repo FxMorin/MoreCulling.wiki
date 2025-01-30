@@ -4,7 +4,7 @@
 Including the API in your project using Jitpack  
 1. Head over to: https://modrinth.com/mod/moreculling/versions
 2. Pick the version you want and copy the version number
-3. Add this to 
+3. Add this to your `repositories` block in `build.gradle`
 ```
 repositories {
     // Other repositories can go above or below Modrinth's. We don't need priority :)
