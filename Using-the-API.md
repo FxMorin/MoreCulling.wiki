@@ -1,10 +1,27 @@
 **MoreCulling has an API to allow mods to take full advantage of the extra performance.**  
   
-## Using JitPack + Gradle
+## Using Modrinth + Gradle
 Including the API in your project using Jitpack  
-1. Head over to: https://jitpack.io/#fxmorin/MoreCulling  
-2. Pick the version you want and select `Get it`  
-3. Include the API using the link provided by JitPack. Should something look like this: `modApi 'com.github.fxmorin:MoreCulling:LATEST'`
+1. Head over to: https://modrinth.com/mod/moreculling/versions
+2. Pick the version you want and copy the version number
+3. Add this to 
+```
+repositories {
+    // Other repositories can go above or below Modrinth's. We don't need priority :)
+    exclusiveContent {
+        forRepository {
+            maven {
+                name = "Modrinth"
+                url = "https://api.modrinth.com/maven"
+            }
+        }
+        filter {
+            includeGroup "maven.modrinth"
+        }
+    }
+}
+```
+3. Include the API using the link provided by JitPack. Should something look like this: `modApi 'maven.modrinth:moreculling:VERSION_NUMBER'`
 4. Reload Gradle and that's it, the API can now be used in your mod.
 Now you can follow the [API Docs](https://github.com/fxmorin/MoreCulling/wiki/Using-the-API#using-custom-block-culling) to use the API correctly  
   
