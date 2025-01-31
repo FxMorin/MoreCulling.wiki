@@ -21,7 +21,7 @@ repositories {
     }
 }
 ```
-3. Include the API using the link provided by JitPack. Should something look like this: `modApi 'maven.modrinth:moreculling:VERSION_NUMBER'`
+3. Include the API using the link provided by JitPack. Should something look like this: `modApi 'maven.modrinth:moreculling:VERSION_NUMBER-MODLOADER'`
 4. Reload Gradle and that's it, the API can now be used in your mod.
 Now you can follow the [API Docs](https://github.com/fxmorin/MoreCulling/wiki/Using-the-API#using-custom-block-culling) to use the API correctly  
   
